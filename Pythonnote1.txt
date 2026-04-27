@@ -1,0 +1,13 @@
+>>>Closing parentheses ()
+
+ 'varaiable' is container which store value.
+
+"=" Assignment Operator.
+
+python exetension is '.py'
+
+Interpreter mode and script mode
+
+Google collab
+
+".ipynb" Exetension of jupyter Notebook
